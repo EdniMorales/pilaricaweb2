@@ -194,7 +194,6 @@
                         <li class="nav-item">
                             <a class="nav-link" href="<?= base_url ?>Contacto/index">Contacto</a>
                         </li>
-
                     </ul>
                     <div class="searchbar">
                         <input class="search_input" id="buscador-prod-index" type="text" name="" placeholder="Buscar" />

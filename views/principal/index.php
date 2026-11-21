@@ -26,14 +26,23 @@
         </div>
     </div>
 </div>
+
+
 <script type="module">
     import * as random from '<?= base_url ?>js/random.js';
 </script>
+
+
+
 <section class="fondo-carrucel-prod">
     <div>
         <h1 class="subtit-prod-fav-6">Conoce nuestra variedad de productos</h1>
     </div>
+
+
     <div class="card-carousel" id="contenedorCarrucelProductos">
+
+
         <div class="card">
             <div class="image-container" onclick="window.location.href='../Principal/index'">
                 <img src="../assets/new-cheese/default.png" alt="Error categoria">
@@ -52,8 +61,19 @@
             </div>
             <p class="text_card_description">No se encontraron productos.</p>
         </div>
+
+
+        
     </div>
+
+
 </section>
+
+
+
+
+
+
 <section class="fondo stilo-section-prod-fav-3 text-center">
     <div class="px-5 my-5 stilo-prod-fav-3">
         <div class="row">

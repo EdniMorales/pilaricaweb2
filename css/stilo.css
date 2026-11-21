@@ -200,7 +200,7 @@ margin-top: 5%;
 @media screen and (max-width: 940px) {
 /* .tab-1-image {
 display: none;
-    } */
+} */
 }
 .tit-prod-fav-1{
 font-family: "Lexend", bold;
@@ -285,11 +285,7 @@ margin-bottom: -15%;
 padding-bottom: 5%;
 width: 100%;
 }
-.fondo-carrucel-prod{
-background-color: #FFFFFF;
-margin-top: 25%;
-margin-bottom: 5%;
-}
+
 .tab-1{
 margin-top: 5%;
 }
@@ -426,13 +422,11 @@ padding-left: 35%;
 padding-right: -25%;
 }
 
-
 /* .tab-1-image {
 margin-top: -15%;
 width: 100%;
 height: 430px;
 } */
-
 
 .edit-img-yog{
 width: 100%;
@@ -456,9 +450,7 @@ object-fit: cover;
 z-index: 3;
 }
 
- */
-
-
+*/
 
 .banner-onda{
 width: 100%;
@@ -957,6 +949,7 @@ filter: brightness(50%);
 filter: brightness(100%);
 transform: scale(1);
 }
+
 .portfolio-item {
 display: block;
 overflow: hidden;
@@ -966,6 +959,7 @@ margin: auto auto 1rem;
 -moz-box-shadow: 2px 7px 34px -8px rgba(0, 0, 0, 0.75);
 box-shadow: 2px 7px 34px -8px rgba(0, 0, 0, 0.75);
 }
+
 .portfolio-item .caption {
 display: flex;
 height: 100%;
@@ -1033,6 +1027,7 @@ background-color: rgba(29, 128, 159, 0.9);
 clip-path: inset(2rem);
 }
 }
+
 .parallax {
 width: 100%;
 margin-top: 5%;
@@ -1091,155 +1086,161 @@ margin-top: 20%;
 background-repeat: no-repeat;
 }
 
-
 /*Estilos de Seccion Formulario Proveedores*/
 /* Full Display */
 .contacto-1 {
-  width: 100%;  
-  margin-top: 10%;
-  margin-bottom: 5%;
-  background-color: #ffffff;    
+width: 100%;
+margin-top: 10%;
+margin-bottom: 5%;
+background-color: #ffffff;
 
 }
 
-    .formulario-proveedor {
-      max-width: 1000px;
-      margin: 40px auto;
-    }
+.formulario-proveedor {
+max-width: 1000px;
+margin: 40px auto;
+}
 
-    .card {
-      border: none;
-      border-radius: 16px;
-      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
-    }
+.card {
+border: none;
+border-radius: 16px;
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
 
-    .card-header {
-      background-color: #212529;
-      color: white;
-      border-radius: 16px 16px 0 0 !important;
-      padding: 20px;
-    }
+.card-header {
+background-color: #212529;
+color: white;
+border-radius: 16px 16px 0 0 !important;
+padding: 20px;
+}
 
-    .seccion-titulo {
-      font-size: 18px;
-      font-weight: 600;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 8px;
-      margin-bottom: 20px;
-      margin-top: 10px;
-    }
+.seccion-titulo {
+font-size: 18px;
+font-weight: 600;
+border-bottom: 1px solid #ddd;
+padding-bottom: 8px;
+margin-bottom: 20px;
+margin-top: 10px;
+}
 
-    .form-label {
-      font-weight: 500;
-    }
+.form-label {
+font-weight: 500;
+}
 
-    /*Estilos de Seccion Formulario Clientes*/
+/*Estilos de Seccion Formulario Clientes*/
 /* Full Display */
 .contacto-2 {
-  width: 100%;  
-  margin-top: 10%;
-  margin-bottom: 5%;
-  background-color: #ffffff;    
+width: 100%;
+margin-top: 10%;
+margin-bottom: 5%;
+background-color: #ffffff;
 
 }
 
+.formulario-cliente {
+max-width: 1050px;
+margin: 40px auto;
+}
 
-   .formulario-cliente {
-      max-width: 1050px;
-      margin: 40px auto;
-    }
+.card {
+border: none;
+border-radius: 18px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
 
-    .card {
-      border: none;
-      border-radius: 18px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    }
+.card-header {
+background-color: #212529;
+color: white;
+border-radius: 18px 18px 0 0 !important;
+padding: 22px;
+}
 
-    .card-header {
-      background-color: #212529;
-      color: white;
-      border-radius: 18px 18px 0 0 !important;
-      padding: 22px;
-    }
+.titulo-seccion {
+font-size: 18px;
+font-weight: 600;
+margin-top: 10px;
+margin-bottom: 18px;
+padding-bottom: 8px;
+border-bottom: 1px solid #ddd;
+}
 
-    .titulo-seccion {
-      font-size: 18px;
-      font-weight: 600;
-      margin-top: 10px;
-      margin-bottom: 18px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid #ddd;
-    }
+.form-label {
+font-weight: 500;
+}
 
-    .form-label {
-      font-weight: 500;
-    }
+/* Estilos de Seccion Formulario Quejas y Sugerencias */
+.seccion-contacto {
+padding: 60px 0;
+}
+
+.contact-card {
+border: none;
+border-radius: 18px;
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+overflow: hidden;
+}
+
+.contact-info {
+background-color: #212529;
+color: white;
+height: 100%;
+padding: 40px;
+}
+
+.contact-info h2 {
+font-weight: 700;
+}
+
+.contact-info p {
+color: #ced4da;
+}
+
+.dato-contacto {
+margin-bottom: 20px;
+}
+
+.dato-contacto strong {
+display: block;
+color: white;
+margin-bottom: 4px;
+}
+
+.form-control,
+.form-select {
+border-radius: 10px;
+min-height: 48px;
+}
+
+textarea.form-control {
+min-height: 130px;
+}
+
+.btn-contacto {
+border-radius: 30px;
+padding: 10px 28px;
+}
+
+#map {
+width: 100%;
+height: 420px;
+border-radius: 16px;
+}
+
+@media (max-width: 767.98px) {
+.contact-info {
+padding: 30px;
+}
+
+#map {
+height: 320px;
+}
+}
 
 
-    /* Estilos de Seccion Formulario Quejas y Sugerencias */
-        .seccion-contacto {
-      padding: 60px 0;
-    }
 
-    .contact-card {
-      border: none;
-      border-radius: 18px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-      overflow: hidden;
-    }
-
-    .contact-info {
-      background-color: #212529;
-      color: white;
-      height: 100%;
-      padding: 40px;
-    }
-
-    .contact-info h2 {
-      font-weight: 700;
-    }
-
-    .contact-info p {
-      color: #ced4da;
-    }
-
-    .dato-contacto {
-      margin-bottom: 20px;
-    }
-
-    .dato-contacto strong {
-      display: block;
-      color: white;
-      margin-bottom: 4px;
-    }
-
-    .form-control,
-    .form-select {
-      border-radius: 10px;
-      min-height: 48px;
-    }
-
-    textarea.form-control {
-      min-height: 130px;
-    }
-
-    .btn-contacto {
-      border-radius: 30px;
-      padding: 10px 28px;
-    }
-
-    #map {
-      width: 100%;
-      height: 420px;
-      border-radius: 16px;
-    }
-
-    @media (max-width: 767.98px) {
-      .contact-info {
-        padding: 30px;
-      }
-
-      #map {
-        height: 320px;
-      }
-    }
+/* Estilos del Carrusel*/
+.fondo-carrucel-prod{
+background-color: #FFFFFF;
+margin-top: 25%;
+margin-bottom: 5%;
+}
