@@ -415,137 +415,155 @@ function lanzarPaginaDeError(){
     return json_encode(['mensaje' => 'Se mandó a la página de error']);
 }
 
-function traerImagenFront($path) {
-    ini_set('memory_limit', '512M');
+    function traerImagenFront($path) {
+        ini_set('memory_limit', '512M');
 
-    // =========================
-    //  CORS PARA IMÁGENES
-    // =========================
-    $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
-    $aplicarWatermark = true;
-
-    // Header CORS
-    $allowed = [
-        "http://localhost",
-        "http://127.0.0.1",
-        "https://pilarica.mx",
-    ];
-    if (in_array($origin, $allowed)) {
-        header("Access-Control-Allow-Origin: $origin");
-    }
-    header("Vary: Origin");
-
-    // =========================
-    // CONFIGURACIÓN DE RUTA
-    // =========================
-    $rutaBase = "/home/fvyvvdbc/resourse/";
-    $path = $_GET['img'] ?? '';
-
-    if (empty($path)) {
-        header("HTTP/1.1 400 Bad Request");
-        exit("No se especificó imagen.");
-    }
-
-    // Limpiar ruta
-    $path = str_replace(['..', '\\'], '', $path);
-    $rutaCompleta = realpath($rutaBase . $path);
-
-    if ($rutaCompleta === false || strpos($rutaCompleta, realpath($rutaBase)) !== 0 || !file_exists($rutaCompleta)) {
-        header("HTTP/1.1 404 Not Found");
-        exit("Imagen no encontrada.");
-    }
-
-    // Limpiar buffers
-    while (ob_get_level()) ob_end_clean();
-
-    $mime = mime_content_type($rutaCompleta) ?: 'application/octet-stream';
-    $imagen = basename($rutaCompleta);
-
-    // =========================
-    // DETECTAR SI SE DEBE APLICAR WATERMARK
-    // =========================
-    $referer = $_SERVER['HTTP_REFERER'] ?? '';
-    $hostReferer = parse_url($referer, PHP_URL_HOST) ?? '';
-
-    // Si viene desde tu dominio, no aplicar watermark
-    if ($hostReferer === "pilarica.mx") {
-        $aplicarWatermark = false;
-    } else {
-        // Descarga directa o desde otro dominio → aplicar watermark
+        // Evitar que warnings y deprecated contaminen la imagen
+        ini_set('display_errors', '0');
+        ini_set('log_errors', '1');
+        
+        // =========================
+        //  CORS PARA IMÁGENES
+        // =========================
+        $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
         $aplicarWatermark = true;
-        // Forzar descarga
-        header('Content-Disposition: attachment; filename="' . $imagen . '"');
-    }
 
-    // =========================
-    // ENVIAR IMAGEN CON WATERMARK
-    // =========================
-    if ($aplicarWatermark && strpos($mime, 'image/') === 0) {
+        // Header CORS
+        $allowed = [
+            "http://localhost",
+            "http://127.0.0.1",
+            "https://pilarica.mx",
+        ];
+        if (in_array($origin, $allowed)) {
+            header("Access-Control-Allow-Origin: $origin");
+        }
+        header("Vary: Origin");
 
-        $imgResource = false;
-        switch ($mime) {
-            case 'image/png':  $imgResource = @imagecreatefrompng($rutaCompleta); break;
-            case 'image/jpeg':
-            case 'image/jpg': $imgResource = @imagecreatefromjpeg($rutaCompleta); break;
-            case 'image/gif':  $imgResource = @imagecreatefromgif($rutaCompleta); break;
+        // =========================
+        // CONFIGURACIÓN DE RUTA
+        // =========================
+        $rutaBase = "/home/fvyvvdbc/resourse/";
+        $path = $_GET['img'] ?? '';
+
+        if (empty($path)) {
+            header("HTTP/1.1 400 Bad Request");
+            exit("No se especificó imagen.");
         }
 
-        if (!$imgResource) {
-            error_log("GD no pudo abrir la imagen: $rutaCompleta ($mime)");
-            readfile($rutaCompleta);
+        // Limpiar ruta
+        $path = str_replace(['..', '\\'], '', $path);
+        $baseReal = realpath($rutaBase);
+        $rutaCompleta = realpath($rutaBase . $path);
+
+            if (
+                $baseReal === false ||
+                $rutaCompleta === false ||
+                !str_starts_with($rutaCompleta, $baseReal . DIRECTORY_SEPARATOR) ||
+                !is_file($rutaCompleta)
+            ) {
+                http_response_code(404);
+                exit("Imagen no encontrada.");
+            }
+
+        // Limpiar buffers
+        while (ob_get_level()) ob_end_clean();
+
+        $mime = mime_content_type($rutaCompleta) ?: 'application/octet-stream';
+        $imagen = basename($rutaCompleta);
+
+        // =========================
+        // DETECTAR SI SE DEBE APLICAR WATERMARK
+        // =========================
+        $referer = $_SERVER['HTTP_REFERER'] ?? '';
+        $hostReferer = parse_url($referer, PHP_URL_HOST) ?? '';
+
+        // Si viene desde tu dominio, no aplicar watermark
+        if ($hostReferer === "pilarica.mx") {
+            $aplicarWatermark = false;
+        } else {
+            // Descarga directa o desde otro dominio → aplicar watermark
+            $aplicarWatermark = true;
+            // Forzar descarga
+            header('Content-Disposition: attachment; filename="' . $imagen . '"');
+        }
+
+        // =========================
+        // ENVIAR IMAGEN CON WATERMARK
+        // =========================
+        if ($aplicarWatermark && strpos($mime, 'image/') === 0) {
+
+            $imgResource = false;
+            switch ($mime) {
+                case 'image/png':  $imgResource = @imagecreatefrompng($rutaCompleta); break;
+                case 'image/jpeg': $imgResource = @imagecreatefromjpeg($rutaCompleta); break;
+                case 'image/jpg': $imgResource = @imagecreatefromjpeg($rutaCompleta); break;
+                case 'image/gif':  $imgResource = @imagecreatefromgif($rutaCompleta); break;
+            }
+
+            if (!$imgResource) {
+                error_log("GD no pudo abrir la imagen: $rutaCompleta ($mime)");
+                http_response_code(500);
+                exit("No se pudo procesar la imagen.");
+            }
+
+            $width = imagesx($imgResource);
+            $height = imagesy($imgResource);
+            $color = imagecolorallocatealpha($imgResource, 255, 0, 0, 80);
+            $texto = "LACTEOS LA PILARICA";
+            $font = 10;
+
+            $textWidth = imagefontwidth($font) * strlen($texto);
+            $textHeight = imagefontheight($font);
+
+            $spacingX = $textWidth + 50;
+            $spacingY = $textHeight + 50;
+
+            // Dibujar watermark diagonal
+            for ($y = -$height; $y < $height * 2; $y += $spacingY) {
+                for ($x = -$width; $x < $width * 2; $x += $spacingX) {
+                    imagestring($imgResource, $font, $x, $y, $texto, $color);
+                }
+            }
+
+            // Captura y envío
+            ob_start();
+            switch ($mime) {
+                case 'image/png':  imagepng($imgResource); break;
+                case 'image/jpeg': imagejpeg($imgResource, null, 90); break;
+                case 'image/gif':  imagegif($imgResource); break;
+            }
+            $binaryData = ob_get_clean();
+            // imagedestroy($imgResource);
+
+            // Liberar referencia a la imagen
+            unset($imgResource);
+
+            if ($binaryData === false) {
+                http_response_code(500);
+                exit("Error al generar la imagen.");
+            }
+
+            header('Content-Type: ' . $mime);
+            //header_remove('Transfer-Encoding');
+            header('Content-Length: ' . strlen($binaryData));
+
+            echo $binaryData;
             exit;
         }
 
-        $width = imagesx($imgResource);
-        $height = imagesy($imgResource);
-        $color = imagecolorallocatealpha($imgResource, 255, 0, 0, 80);
-        $texto = "LACTEOS LA PILARICA";
-        $font = 10;
-
-        $textWidth = imagefontwidth($font) * strlen($texto);
-        $textHeight = imagefontheight($font);
-
-        $spacingX = $textWidth + 50;
-        $spacingY = $textHeight + 50;
-
-        // Dibujar watermark diagonal
-        for ($y = -$height; $y < $height * 2; $y += $spacingY) {
-            for ($x = -$width; $x < $width * 2; $x += $spacingX) {
-                imagestring($imgResource, $font, $x, $y, $texto, $color);
-            }
-        }
-
-        // Captura y envío
-        ob_start();
-        switch ($mime) {
-            case 'image/png':  imagepng($imgResource); break;
-            case 'image/jpeg': imagejpeg($imgResource, null, 90); break;
-            case 'image/gif':  imagegif($imgResource); break;
-        }
-        $binaryData = ob_get_clean();
-        imagedestroy($imgResource);
-
+        // =========================
+        // ENVIAR IMAGEN ORIGINAL (SIN WATERMARK)
+        // =========================
         header('Content-Type: ' . $mime);
-        header_remove('Transfer-Encoding');
-        header('Content-Length: ' . strlen($binaryData));
+        header('Content-Disposition: inline; filename="' . $imagen . '"');
+        header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
+        header('Pragma: no-cache');
 
-        echo $binaryData;
+        $size = filesize($rutaCompleta);
+        header("Content-Length: $size");
+        readfile($rutaCompleta);
         exit;
     }
-
-    // =========================
-    // ENVIAR IMAGEN ORIGINAL (SIN WATERMARK)
-    // =========================
-    header('Content-Type: ' . $mime);
-    header('Content-Disposition: inline; filename="' . $imagen . '"');
-    header('Cache-Control: no-store, no-cache, must-revalidate, max-age=0');
-    header('Pragma: no-cache');
-
-    $size = filesize($rutaCompleta);
-    header("Content-Length: $size");
-    readfile($rutaCompleta);
-    exit;
-}
 
 // Verificar qué función ejecutar en base a un parámetro
 if (isset($_GET['action'])) {
