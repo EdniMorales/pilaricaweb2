@@ -10,17 +10,17 @@
         </div>
         <div class="carousel-inner ">
             <div class="carousel-item active">
-                <img src="<?= base_url ?>assets/new-cheese/banners/navidad-2026/dic-1920x670-100.jpg"
-                    class="d-block w-100 img-banner img-banner-responsive" alt="...">
+                <img id="img-carrusel-principal-1"
+                     alt="...">
             </div>
 
             <div class="carousel-item">
-                <img src="<?= base_url ?>assets/new-cheese/banners/navidad-2026/dic2-1920x670-100.jpg"
-                    class="d-block w-100 img-banner img-banner-responsive" alt="...">
+                <img id="img-carrusel-principal-2"
+                     alt="...">
             </div>
             <div class="carousel-item">
-                <img src="<?= base_url ?>assets/new-cheese/banners/navidad-2026/dic3-1920x670-100.jpg"
-                    class="d-block w-100 img-banner img-banner-responsive" alt="...">
+                <img id="img-carrusel-principal-3"
+                     alt="...">
             </div>
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"

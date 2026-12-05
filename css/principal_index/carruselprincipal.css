@@ -1,0 +1,116 @@
+
+
+/* =========================================
+    DICCIONARIO DE IMAGENES
+   ========================================= 
+*/
+
+:root {
+    /* IMAGENES COMPUTADORAS*/
+    --img-carrusel-1_1920X670: url('../../assets/new-cheese/banners/navidad-2026/1920X670/dic-1920x670.jpg');
+    --img-carrusel-2_1920X670: url('../../assets/new-cheese/banners/navidad-2026/1920X670/dic2-1920x670-100.jpg');
+    --img-carrusel-3_1920X670: url('../../assets/new-cheese/banners/navidad-2026/1920X670/dic3-1920x670-100.jpg');
+
+    /* IMAGENES LAPTOPS Y TABLETS */
+    --img-carrusel-1_1280X670: url('../../assets/new-cheese/banners/navidad-2026/1280X670/dic-1280x670.jpg');
+    --img-carrusel-2_1280X670: url('../../assets/new-cheese/banners/navidad-2026/1280X670/dic2-1280x670-100.jpg');
+    --img-carrusel-3_1280X670: url('../../assets/new-cheese/banners/navidad-2026/1280X670/dic3-1280x670-100.jpg');
+
+    /* IMAGENES CELULARES */
+    --img-carrusel-1_390X430: url('../../assets/new-cheese/banners/navidad-2026/390X430/dic-390x430.jpg');
+    --img-carrusel-2_390X430: url('../../assets/new-cheese/banners/navidad-2026/390X430/dic2-390x430.jpg');
+    --img-carrusel-3_390X430: url('../../assets/new-cheese/banners/navidad-2026/390X430/dic3-390x430.jpg');
+}
+
+
+/* =========================================
+    ESTILOS GENERALES
+   ========================================= 
+*/
+
+.carousel-inner {
+    width: 100%;
+    max-width: auto; /* Evita que la imagen se estire de más en monitores ultrawide */
+    overflow: hidden; /* Evita cualquier desborde horizontal del carrusel */
+    padding-top: 60px; /* Ajuste de la separacion de la parte superior*/
+    margin: 0 auto 40px auto; /* Ajuste de la separacion de la parte inferior*/
+}
+
+.carousel-item {
+    Height: auto !important; /* Ajusta la altura automáticamente del contenedor de las imagenes de carrusel */
+}
+
+.carousel-inner .carousel-item img {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important; /* Mantiene la proporción exacta de la imagen sin recortarla */
+    max-width: 100% !important;
+    margin: 0 auto; /* Centra la imagen horizontalmente */
+    object-fit: contain;
+}
+
+#img-carrusel-principal-1 {
+    content: var(--img-carrusel-1_1920X670);
+    display: block !important;
+    width: 100% !important;
+}
+#img-carrusel-principal-2 {
+    content: var(--img-carrusel-2_1920X670);
+    display: block !important;
+    width: 100% !important;
+}
+#img-carrusel-principal-3 {
+    content: var(--img-carrusel-3_1920X670);
+    display: block !important;
+    width: 100% !important;
+}
+
+/* =========================================
+    LAPTOPS Y TABLETS 
+   ========================================= 
+*/
+
+@media (768px <= width <= 1280px) {
+    #img-carrusel-principal-1 {
+        content: var(--img-carrusel-1_1280X670);
+    }
+    #img-carrusel-principal-2 {
+        content: var(--img-carrusel-2_1280X670);
+    }
+    #img-carrusel-principal-3 {
+        content: var(--img-carrusel-3_1280X670);
+    }
+
+    .carousel-inner {
+        margin-bottom: -40px; /* Ajuste de la separacion de la parte inferior*/
+        /* Es negativo por que la imagen empuja el contenedor hacia abajo*/
+    }
+}
+
+/* =========================================
+    CELULARES (< 768px)
+   ========================================= 
+*/
+
+@media (width < 768px) {
+    #img-carrusel-principal-1 {
+        content: var(--img-carrusel-1_390X430);
+    }
+    #img-carrusel-principal-2 {
+        content: var(--img-carrusel-2_390X430);
+    }
+    #img-carrusel-principal-3 {
+        content: var(--img-carrusel-3_390X430);
+    }
+
+    .img-banner-responsive {
+        height: 430px; /* Ajusta esta altura según el alto de tu carrusel en móvil */
+        object-fit: cover; /* Evita que la imagen se estire o deforme */
+        object-position: center center; /* Centra la imagen exacta en vertical y horizontal */
+    }
+
+    .carousel-inner {
+        margin-bottom: -40px; /* Ajuste de la separacion de la parte inferior*/
+        /* Es negativo por que la imagen empuja el contenedor hacia abajo*/
+    }
+}

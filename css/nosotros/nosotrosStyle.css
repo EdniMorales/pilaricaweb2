@@ -1,0 +1,223 @@
+
+/* Estructura responsiva nosotros */
+@media screen and (max-width: 768px) {
+.masthead {
+    margin-top: 45%;
+    width: 100%;
+    height: 430px;
+    background-image: url("../../assets/new-cheese/banners/dia-de-muertos-nov-390x430.jpg");
+}
+
+.img-banner-responsive{
+    margin-top: 45%;
+    width: 100%;
+    height: 430px;
+    background-image: url("../../assets/new-cheese/banners/dia-de-muertos-nov-390x430.jpg");
+}      
+
+.title-1{
+    display: none;
+}
+.title-2 {
+    font-size: 50px;
+    background: none;
+}
+
+.info-somos{
+    font-size: 20px;
+    margin-top: 5%;
+    line-height: 1.5;
+    text-align: center;
+    font-weight: 800;
+
+}
+.title-n-history{
+    font-size: 35px;
+    color: #0F1E53;
+    margin-top: 5%;
+    line-height: 1;
+    text-align: center;
+    margin-top: -15%;
+}
+.title2-n-history{
+    font-size: 23px;
+    color: #0F1E53;
+    margin-top: 5%;
+    line-height: 1;
+    text-align: center;
+    margin-top: -5%;
+    background: #F5B94B ;
+}
+.title3-n-history{
+    font-size: 28px;
+    color: #0F1E53;
+    margin-top: 5%;
+    line-height: 1;
+    text-align: center;
+    margin-top: 5%;
+    background: #F5B94B ;
+}
+.title4-n-history{
+    font-size: 28px;
+    color: #0F1E53;
+    margin-top: 5%;
+    line-height: 1;
+    text-align: center;
+    margin-top: 5%;
+    background: #F5B94B ;
+}
+.descrip-n-history{
+    font-size: 15px;
+    color: #0F1E53;
+    margin-top: 5%;
+    line-height: 1.5;
+    text-align: justify;
+    font-weight: 800;
+}
+.info-tit{
+    font-size: 35px;
+    margin-top: -25%;
+}
+.fondo{
+    background: #FFF9F4;
+}
+.info-somos-1{
+    font-size: 16px;
+    margin-top: 5%;
+    line-height: 1.5;
+    text-align: justify;
+    font-weight: 800;
+    background: #FFF9F4;
+    color: #0F1E53;
+}
+.info-tit-ce{
+    font-size: 45px;
+    margin-top: 5%;
+    line-height: 1.5;
+    text-align: center;
+    font-weight: 800;
+}
+.info-somos-2{
+    width: 100%;
+    font-size: 35px;
+    margin-top: 5%;
+    line-height: 1.5;
+    text-align: center;
+    font-weight: 800;
+    background: #FFF9F4;
+    color: #0F1E53;
+}
+.info-somos-2{
+    /* min-width: 100%; */
+    width: 100%;
+    /* max-width: 100%; */
+    height: 300px;
+    /* position: relative; */
+    /* background-size: cover; */
+    background-repeat: no-repeat;
+    /* padding-right: 15%; */
+}
+
+.masthead6 {
+    width: 100%;
+    height: 350px;
+    background-image: url("../../assets/new-cheese/historias/Foto-historia-3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 0%;
+}
+.txt-links{
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-align: justify;
+}
+.txt-links-dir{
+    font-family: "Lato", sans-serif;
+    font-size: 15px;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-align: center;
+}
+.txt-catego-foot {
+    font-family: "Lato", sans-serif;
+    font-size: 21px;
+    font-weight: 200;
+    color: #ffffff;
+    text-align: center;
+    margin-top: -10%;
+    /* text-shadow:
+    -5px -5px 0 #FFF9F4,
+    3px -3px 0 #FFF9F4,
+    -5px 5px 0 #FFF9F4,
+    3px 3px 0 #FFF9F4;
+    line-height: 0.8; /* Reduce espacio entre líneas */
+}
+.txt-catego-foot-1{
+    font-family: "Lato", sans-serif;
+    font-size: 25px;
+}
+
+}
+
+ .masthead1{
+    width: 100%;
+    height: 550px;
+    min-height: 150px;
+    background-image: url("../../assets/nosotros/quienes-somos-nueva.jpg");
+    background-size: cover;
+    /* background-position: center; */
+    background-repeat: no-repeat;
+    margin-top: 8%;
+} 
+
+
+/* Múltiples condiciones */
+
+
+
+/* 
+@media screen and (max-width: 2336px) {
+.edit-img-yog{
+position: absolute;
+top: -10%;
+left: 50%;
+transform: translateX(-50%);
+width: 80%;
+height: 120%;
+object-fit: cover;
+z-index: 3;
+margin-top: 15%;
+}
+}
+
+
+@media screen and (max-width: 1604px) {
+.edit-img-yog{
+position: absolute;
+top: -10%;
+left: 50%;
+transform: translateX(-50%);
+width: 80%;
+height: 85%;
+object-fit: cover;
+z-index: 3;
+margin-top: 25%;
+}
+}
+@media screen and (max-width: 1396px) {
+.edit-img-yog{
+position: absolute;
+top: -10%;
+left: 40%;
+transform: translateX(-50%);
+width: 90%;
+height: 85%;
+object-fit: cover;
+z-index: 3;
+margin-top: 35%;
+}
+}
+ */
