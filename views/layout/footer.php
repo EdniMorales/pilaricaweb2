@@ -63,6 +63,7 @@
             </div>
         </div>
     </section>
+
     <div class="text-center text-white p-4" style="background-color: #113D7C">
         © 2026 Copyright |<p>Lacteos La Pilarica</p>
         <a data-mdb-ripple-init class="btn btn-primary texto-normal" style="background-color: #3b5998;color: #ffffff;"
@@ -79,7 +80,9 @@
         <a data-mdb-ripple-init class="btn btn-primary texto-normal" style="background-color: #25d366;color: #ffffff;" href="https://wa.me/525645438166" target="_blank" rel="noopener noreferrer"
             role="button"><i class="fab fa-whatsapp"></i></a>
     </div>
+
 </footer>
+
 <script>
     var prevScrollpos = window.pageYOffset;
     window.onscroll = function() {

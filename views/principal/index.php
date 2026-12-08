@@ -166,7 +166,10 @@
             </div>
         </div>
     </section>
+
     <section class="cont-color">
+
+
         <div class="ps-md-0 cont-1-2">
             <!-- ps-md-0 -->
             <div class="row">
@@ -174,6 +177,8 @@
                 <h3 class="title-mens text-center">
                     ¿Te interesa formar parte de la red de <span class="txt-dec-1"> distribución</span> Pilarica?
                 </h3>
+
+
                 <div class="col-lg-6 bg-image">
 
                     <p class="title-mens-1">
@@ -266,18 +271,24 @@
                                             </div>
                                         </div>
                                     </form>
+
+
                                     <div class="row g-3">
                                         <div class="col-md-12" style="margin-top: 40px;">
                                             <button class="btn btn-primary" name="BotonEnviarQS"
                                                 id="BotonEnviarQS">Enviar</button>
                                         </div>
                                     </div>
+
+                                    
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+
+
         </div>
     </section>
     <!-- <section class="fondo py-5 tab-1 tab-1-image">

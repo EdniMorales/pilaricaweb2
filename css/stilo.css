@@ -2,13 +2,13 @@
 /*
   I M P O R T A C I O N E S 
 */
+@import url('stilo-720.css');
+@import url('stilo-letra.css');
 
 @import url('./formularios/clientes/formularioClientes.css');
 @import url('./formularios/proveedores/formularioProveedores.css');
 @import url('./contacto/contactoStyle.css');
 
-@import url('stilo-720.css');
-@import url('stilo-letra.css');
 
 
 @import
