@@ -68,7 +68,7 @@
                 <!-- col-xxl-6 -->
                 <div class="text-center info-somos-10">
                     <!-- my-5 -->
-                    <img src="<?= base_url ?>assets/new-cheese/banners/cuatro-anos-de-02.png" alt=""
+                    <img src="<?= base_url ?>assets/new-cheese/banners/mas-de-cuatro-decadas_948x948.png" alt=""
                         class="info-somos-2">
                 </div>
             </div>
@@ -121,7 +121,7 @@
                 </div>
                 <div class="col-lg-12 tab-1-image">
                     <div class="mx-auto mb-5 mb-lg-0">
-                        <img class="mb-3 edit-img-yog" src="<?= base_url ?>assets/new-cheese/banners/inicio.png"
+                        <img class="mb-3 edit-img-yog" src="<?= base_url ?>assets/new-cheese/banners/sabor-normal-01_1061x534.png
                             alt="..." />
                     </div>
                 </div>
