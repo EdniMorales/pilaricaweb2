@@ -166,14 +166,14 @@
             </div>
         </div>
     </section>
-
+<!-- 
     <section class="cont-color">
 
 
         <div class="ps-md-0 cont-1-2">
-            <!-- ps-md-0 -->
+   
             <div class="row">
-                <!-- g-0 -->
+      
                 <h3 class="title-mens text-center">
                     ¿Te interesa formar parte de la red de <span class="txt-dec-1"> distribución</span> Pilarica?
                 </h3>
@@ -290,8 +290,11 @@
 
 
         </div>
-    </section>
-    <!-- <section class="fondo py-5 tab-1 tab-1-image">
+    </section> -->
+
+
+    
+<section class="fondo py-5 tab-1 tab-1-image">
     <div class="container px-5 my-5 tab-1">
         <div class="text-center">
             <p class="title-8 dancing-script-bold">Todas nuestras especialidades</p>
@@ -473,7 +476,7 @@
 
         </div>
     </div>
-</section> -->
+</section> 
 
     <script type="module">
         import * as random from '../js/random.js';

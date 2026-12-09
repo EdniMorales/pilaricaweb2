@@ -1,8 +1,8 @@
 </main>
 <footer class="text-center">
-   <!--  <div>
+    <div>
         <img src="<?= base_url ?>assets/new-cheese/onda.png" class="banner-onda fondo" alt="">
-    </div> -->
+    </div>
     <section class="cont-color2">
         <div class="container text-center text-md-start mt-5">
             <div class="row ">
@@ -14,7 +14,7 @@
                         diferentes, por eso contamos con una extensa gama de productos,
                         elaborados con el mismo amor de siempre.
                     </p>
-                    <p class="txt-links">
+                    <p class="txt-links">   
                         ¡Suscríbete gratis para recibir ofertas, noticias, promociones, recetas y más!</p>
                     <div class="container text-left">
                         <div class="input-group">                                 

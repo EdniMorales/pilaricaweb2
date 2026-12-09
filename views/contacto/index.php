@@ -50,12 +50,109 @@
               </span>
             </div>
 
-          </div>
-        </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           </div>
+                                                                                                 </div>
 
         <!-- FORMULARIO -->
 
-        <div class="col-lg-8">
+
+                <div class="col-lg-8 cont-1-3">
+                    <div class="login d-flex align-items-center py-5">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-md-9 col-lg-8 mx-auto">
+                                    <h3 class="login-heading mb-4 text-center tiitle-quejas">Quejas y Sugerencias</h3>
+                                    <form class="row g-3" id="FormularioQS" enctype="multipart/form-data">
+                                        <div class="col-md-6">
+                                            <label for="NombreFormQS"
+                                                class="form-label tiitle-description">Nombre</label>
+                                            <input type="text" class="form-control" name="NombreFormQS"
+                                                id="NombreFormQS" placeholder="Coloca tu nombre" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="ApellidoFormQS"
+                                                class="form-label tiitle-description">Apellido</label>
+                                            <input type="text" class="form-control" name="ApellidoFormQS"
+                                                id="ApellidoFormQS" placeholder="Coloca tu apellido" required>
+                                        </div>
+                                        <div class="col-md-12">
+                                            <label for="EmailFormQS" class="form-label tiitle-description">Email</label>
+                                            <input type="email" class="form-control" name="EmailFormQS" id="EmailFormQS"
+                                                placeholder="Coloca tu correo" required>
+                                        </div>
+                                        <div class="col-md-12">
+                                            <label for="DireccionFormQS"
+                                                class="form-label tiitle-description">Direccion</label>
+                                            <input type="text" class="form-control" name="DireccionFormQS"
+                                                id="DireccionFormQS" placeholder="Opcional">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="TelFormQS"
+                                                class="form-label tiitle-description">Teléfono</label>
+                                            <input type="tel" class="form-control" name="TelFormQS" id="TelFormQS"
+                                                placeholder="Opcional">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label for="EmpresaFormQS"
+                                                class="form-label tiitle-description">Empresa</label>
+                                            <input type="text" class="form-control" name="EmpresaFormQS"
+                                                id="EmpresaFormQS" placeholder="Opcional">
+                                        </div>
+                                        <div class="col-md-12">
+                                            <label for="TipoFormQS" class="form-label tiitle-description">Tipo de
+                                                mensaje</label>
+                                            <select class="form-select" name="TipoFormQS" id="TipoFormQS" required>
+                                                <option value="" selected disabled>Selecciona el tipo de mensaje
+                                                </option>
+                                                <option value="Queja" class="text-black">Queja</option>
+                                                <option value="Sugerencia" class="text-black">Sugerencia</option>
+                                                <option value="Agradecimiento" class="text-black">Agradecimiento
+                                                </option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-12">
+                                            <label for="MensajeFormQS" class="form-label tiitle-description">Coloca tu
+                                                mensaje aqui</label>
+                                            <textarea type="text" class="form-control" name="MensajeFormQS"
+                                                id="MensajeFormQS" rows="4" required></textarea>
+                                        </div>
+                                        <div class="col-md-2">
+                                            <label for="FileFormQS"
+                                                class="form-label tiitle-description">Adjuntar</label>
+                                            <label for="FileFormQS" class="custom-file-upload">. . .</label>
+                                            <input type="file" class="form-control" name="FileFormQS" id="FileFormQS">
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="checkbox" name="gridCheck"
+                                                    id="gridCheck">
+                                                <label class="form-check-label text-black" for="gridCheck">
+                                                    ¿Te gustaría suscribirte gratis para recibir ofertas, noticias,
+                                                    promociones, recetas y mucho más?
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </form>
+
+
+                                    <div class="row g-3">
+                                        <div class="col-md-12" style="margin-top: 40px;">
+                                            <button class="btn btn-primary" name="BotonEnviarQS"
+                                                id="BotonEnviarQS">Enviar</button>
+                                        </div>
+                                    </div>
+
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+       <!--  <div class="col-lg-8">
           <div class="p-4 p-md-5">
 
             <h3 class="fw-bold mb-4">
@@ -165,7 +262,7 @@
             </form>
 
           </div>
-        </div>
+        </div> -->
 
       </div>
     </div>
