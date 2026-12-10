@@ -291,10 +291,11 @@ padding-bottom: 5%;
 width: 100%;
 }
 .sect-mision-prin{
-margin-top: 5%;
+margin-top: 15%;
 margin-bottom: -15%;
 padding-bottom: 5%;
 width: 100%;
+background-color: #FCF7F7;
 }
 
 .tab-1{
@@ -721,10 +722,7 @@ background-color: #0F1E53;
 .f-1{
 background-color: #0F1E53;
 }
-.f-1-prin{
-background-color: #FCF7F7;
-margin-top: 0%;
-}
+
 .info-tit {
 color: #0F1E53;
 font-size: 50px;

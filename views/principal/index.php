@@ -49,7 +49,7 @@
                 La mejor calidad y sabor artesanal hasta tu mesa | Elaborados 100% Artesanal
             </p>
         </div> -->
-    <div class="sect-mision-prin px-5 f-1-prin">
+    <div class="sect-mision-prin px-5">
         <div class="row justify-content-center">
             <div class="col-lg-6">
                 <div class="text-center my-5">
@@ -166,8 +166,7 @@
             </div>
         </div>
     </section>
-<!-- 
-    <section class="cont-color">
+<!--     <section class="cont-color">
 
 
         <div class="ps-md-0 cont-1-2">
